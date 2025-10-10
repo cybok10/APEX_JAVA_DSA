@@ -6,7 +6,7 @@ public class find_vowel {
         Scanner scan=new Scanner(System.in);
         System.out.println("enter the char : ");
         char alpha=scan.next().charAt(0);
-       alpha= alpha.toLowerCase();
+       alpha = Character.toLowerCase(alpha);
 
         switch(alpha){
             case 'a':
